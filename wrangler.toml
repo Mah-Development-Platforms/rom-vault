@@ -4,4 +4,4 @@ workers_dev = true
 preview_urls = false
 
 [asssets]
-directory = "_site"
+directory = ","
